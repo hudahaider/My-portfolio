@@ -101,6 +101,22 @@
       linkUrl: 'https://veloura-pk.vercel.app/',
       hasSandbox: false,
     },
+    'voice-ai': {
+      code: '07',
+      title: 'Voice AI Assistant',
+      meta: '07 · Python · Speech-to-Text · LLM · Text-to-Speech',
+      image: '/assets/aistudio/voice-ai.png',
+      alt: 'Voice AI Assistant interface',
+      problem:
+        'Replace this with the problem your voice assistant solves.',
+      whatIDid:
+        'Replace this with the tools, APIs, and stack you used to build it.',
+      result:
+        'Replace this with the final outcome or key feature.',
+      linkLabel: 'View Project',
+      linkUrl: 'YOUR_LIVE_OR_GITHUB_LINK',
+      hasSandbox: false,
+    },
   };
 
   /* ------------------------------------------------------------------------
