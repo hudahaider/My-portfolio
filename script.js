@@ -5,6 +5,22 @@
      1. Project Case Study Data
      ------------------------------------------------------------------------ */
   const PROJECTS = {
+     'voice-ai': {
+      code: '07',
+      title: 'Voice AI Assistant',
+      meta: '07 · Python · Speech-to-Text · LLM · Text-to-Speech',
+      image: '/assets/aistudio/voice-ai.png',
+      alt: 'Voice AI Assistant interface',
+      problem:
+        'Replace this with the problem your voice assistant solves.',
+      whatIDid:
+        'Replace this with the tools, APIs, and stack you used to build it.',
+      result:
+        'Replace this with the final outcome or key feature.',
+      linkLabel: 'View Project',
+      linkUrl: 'https://voice-assistant-seven-psi.vercel.app/',
+      hasSandbox: false,
+    },
     'fly-ai': {
       code: '01',
       title: 'FlyAI',
@@ -19,6 +35,22 @@
         'Delivered an end-to-end conversational flight assistant capable of querying live tool data and returning verified, context-grounded responses.',
       linkLabel: 'Open GitHub Repo',
       linkUrl: 'https://github.com/hudahaider/FlyAI',
+      hasSandbox: false,
+    },
+    nutricliff: {
+      code: '04',
+      title: 'NutriCliff',
+      meta: '04 · Next.js · Responsive E-Commerce · Vercel',
+      image: '/assets/aistudio/nutricliff_ade51d7b.png',
+      alt: 'NutriCliff Himalayan Wellness website featuring Ancient wisdom Modern wellness hero and Himalayan Shilajit product display',
+      problem:
+        'Wellness shoppers needed a fast, luxury-grade storefront to explore Himalayan Shilajit products and order seamlessly on any device.',
+      whatIDid:
+        'Designed and built a responsive e-commerce website in Next.js featuring dark editorial merchandising, mobile-first navigation, and cart flows.',
+      result:
+        'Launched a live responsive storefront deployed on Vercel where customers can browse and purchase across desktop and mobile.',
+      linkLabel: 'View Live Project',
+      linkUrl: 'https://nutri-cliff.vercel.app/',
       hasSandbox: false,
     },
     'sentiment-dashboard': {
@@ -53,22 +85,6 @@
       linkUrl: 'https://github.com/hudahaider/FYP---Sentiment-Analysis-based-Well-being-Meter',
       hasSandbox: true,
     },
-    nutricliff: {
-      code: '04',
-      title: 'NutriCliff',
-      meta: '04 · Next.js · Responsive E-Commerce · Vercel',
-      image: '/assets/aistudio/nutricliff_ade51d7b.png',
-      alt: 'NutriCliff Himalayan Wellness website featuring Ancient wisdom Modern wellness hero and Himalayan Shilajit product display',
-      problem:
-        'Wellness shoppers needed a fast, luxury-grade storefront to explore Himalayan Shilajit products and order seamlessly on any device.',
-      whatIDid:
-        'Designed and built a responsive e-commerce website in Next.js featuring dark editorial merchandising, mobile-first navigation, and cart flows.',
-      result:
-        'Launched a live responsive storefront deployed on Vercel where customers can browse and purchase across desktop and mobile.',
-      linkLabel: 'View Live Project',
-      linkUrl: 'https://nutri-cliff.vercel.app/',
-      hasSandbox: false,
-    },
     'expense-tracker': {
       code: '05',
       title: 'Expense Tracker',
@@ -99,22 +115,6 @@
         'Delivered a polished, responsive beauty storefront deployed on Vercel for effortless browsing and shopping across desktop and mobile.',
       linkLabel: 'View Live Project',
       linkUrl: 'https://veloura-pk.vercel.app/',
-      hasSandbox: false,
-    },
-    'voice-ai': {
-      code: '07',
-      title: 'Voice AI Assistant',
-      meta: '07 · Python · Speech-to-Text · LLM · Text-to-Speech',
-      image: '/assets/aistudio/voice-ai.png',
-      alt: 'Voice AI Assistant interface',
-      problem:
-        'Replace this with the problem your voice assistant solves.',
-      whatIDid:
-        'Replace this with the tools, APIs, and stack you used to build it.',
-      result:
-        'Replace this with the final outcome or key feature.',
-      linkLabel: 'View Project',
-      linkUrl: 'https://voice-assistant-seven-psi.vercel.app/',
       hasSandbox: false,
     },
   };
