@@ -5,22 +5,6 @@
      1. Project Case Study Data
      ------------------------------------------------------------------------ */
   const PROJECTS = {
-     'voice-ai': {
-      code: '07',
-      title: 'Voice AI Assistant',
-      meta: '07 · Python · Speech-to-Text · LLM · Text-to-Speech',
-      image: '/assets/aistudio/voice-ai.png',
-      alt: 'Voice AI Assistant interface',
-      problem:
-        'Replace this with the problem your voice assistant solves.',
-      whatIDid:
-        'Replace this with the tools, APIs, and stack you used to build it.',
-      result:
-        'Replace this with the final outcome or key feature.',
-      linkLabel: 'View Project',
-      linkUrl: 'https://voice-assistant-seven-psi.vercel.app/',
-      hasSandbox: false,
-    },
     'fly-ai': {
       code: '01',
       title: 'FlyAI',
@@ -35,6 +19,22 @@
         'Delivered an end-to-end conversational flight assistant capable of querying live tool data and returning verified, context-grounded responses.',
       linkLabel: 'Open GitHub Repo',
       linkUrl: 'https://github.com/hudahaider/FlyAI',
+      hasSandbox: false,
+    },
+     'voice-ai': {
+      code: '07',
+      title: 'Voice AI Assistant',
+      meta: '07 · Python · Speech-to-Text · LLM · Text-to-Speech',
+      image: '/assets/aistudio/voice-ai.png',
+      alt: 'Voice AI Assistant interface',
+      problem:
+        'Replace this with the problem your voice assistant solves.',
+      whatIDid:
+        'Replace this with the tools, APIs, and stack you used to build it.',
+      result:
+        'Replace this with the final outcome or key feature.',
+      linkLabel: 'View Project',
+      linkUrl: 'https://voice-assistant-seven-psi.vercel.app/',
       hasSandbox: false,
     },
     nutricliff: {
