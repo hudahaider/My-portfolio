@@ -114,7 +114,7 @@
       result:
         'Replace this with the final outcome or key feature.',
       linkLabel: 'View Project',
-      linkUrl: 'YOUR_LIVE_OR_GITHUB_LINK',
+      linkUrl: 'https://voice-assistant-seven-psi.vercel.app/',
       hasSandbox: false,
     },
   };
